@@ -1,0 +1,54 @@
+# Личные данные GT6, резервные копии, скриншоты и заставка с госномером
+/.local/
+/device-state/
+/boot-logo/e71/
+/scripts/stage-plate*.py
+/scripts/*.png
+/IMG_*.jpeg
+/IMG_*.jpg
+/IMG_*.HEIC
+gt6-car-factory-pin.txt
+
+# Ключи подписи Android, сопряжение ADB и локальные настройки
+.android/
+adbkey
+adbkey.pub
+adb_known_hosts.pb
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.key
+*.pem
+local.properties
+keystore.properties
+key.properties
+secrets.properties
+.env
+.env.*
+!.env.example
+.aws/
+
+# Сборки, копии APK и данные диагностики
+build/
+.gradle/
+*.apk
+*.aab
+*.apks
+*.idsig
+*.log
+*.logcat
+*.pcap
+*.pcapng
+bugreport-*.zip
+screens.zip
+bootanimation*.zip
+
+# Локальные инструменты
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.idea/
+*.iml
+.DS_Store

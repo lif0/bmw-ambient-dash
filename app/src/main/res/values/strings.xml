@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">BMW Screen</string>
+    <string name="shortcut_channel">Запуск из шторки</string>
+    <string name="shortcut_open">Открыть часы и календарь</string>
+</resources>

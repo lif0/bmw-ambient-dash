@@ -1,0 +1,11 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="io.github.lif0.gt6trial">
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="33"/>
+    <queries>
+        <package android:name="com.szchoiceway.eventcenter"/>
+        <provider android:authorities="com.szchoiceway.eventcenter.SysVarProvider"/>
+    </queries>
+    <application android:allowBackup="false" android:testOnly="true" android:label="GT6 trial">
+        <receiver android:name="io.github.lif0.ambientdash.Gt6StopGuard" android:exported="false" android:process=":guard"/>
+    </application>
+    <instrumentation android:name=".Trial" android:targetPackage="io.github.lif0.gt6trial"/>
+</manifest>
